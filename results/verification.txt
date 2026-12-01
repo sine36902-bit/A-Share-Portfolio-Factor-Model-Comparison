@@ -1,0 +1,3 @@
+PASS: 12 adjusted R² + 15 MAE values match Table A1 at four decimals.
+PASS: FF5F alpha/p-values and relative MAE changes match report.
+PASS: sensitivity checks preserve the two principal rankings.

@@ -1,0 +1,31 @@
+{
+  "python": "3.13.7",
+  "dependencies": {
+    "pandas": "2.3.2",
+    "numpy": "2.3.3",
+    "scipy": "1.16.2",
+    "statsmodels": "0.15.0",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.10.6"
+  },
+  "input_sha256": {
+    "A股历史行情_20140101_20251231_日线.xlsx": "5282b8915c05ead519eaf97dfad8878c0764378a038c5d82e66e1ed0b064cfa0",
+    "fivefactor_monthly.csv": "9ecfe951f4886eddb4100ba7ff1d6dd4afe14748539a322ddec3cdf6353412b4"
+  },
+  "train_n": 115,
+  "test_n": 24,
+  "excluded_months": [
+    "2014-01",
+    "2015-10",
+    "2015-11",
+    "2015-12",
+    "2016-01"
+  ],
+  "prediction_rows": 360,
+  "weights_ICBC": {
+    "等权重": 0.5,
+    "最小方差": 0.9331,
+    "最大效用": 0.4457
+  },
+  "lag_months": 2
+}
